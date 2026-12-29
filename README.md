@@ -38,6 +38,7 @@ Model XGBoost juga telah diintegrasikan ke dalam REST API menggunakan **FastAPI*
 ### 1. Instalasi Dependensi
 ```bash
 pip install -r requirements.txt
+```
 
 ## Struktur Folder
 ```text
