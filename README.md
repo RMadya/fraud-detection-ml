@@ -31,6 +31,14 @@ Proyek *Machine Learning* untuk mendeteksi transaksi kartu kredit yang terindika
 ## Interpretasi Model (SHAP)
 Berdasarkan *SHAP Summary Plot* pada model XGBoost, 4 fitur utama yang paling memengaruhi keputusan deteksi *fraud* adalah **`V14`**, **`V4`**, **`V10`**, dan **`V12`**.
 
+## Menjalankan REST API (FastAPI)
+
+Model XGBoost juga telah diintegrasikan ke dalam REST API menggunakan **FastAPI**.
+
+### 1. Instalasi Dependensi
+```bash
+pip install -r requirements.txt
+
 ## Struktur Folder
 ```text
 fraud-detection-ml/
@@ -42,11 +50,3 @@ fraud-detection-ml/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
-
-## Menjalankan REST API (FastAPI)
-
-Model XGBoost juga telah diintegrasikan ke dalam REST API menggunakan **FastAPI**.
-
-### 1. Instalasi Dependensi
-```bash
-pip install -r requirements.txt
