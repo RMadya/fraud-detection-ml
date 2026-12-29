@@ -42,3 +42,11 @@ fraud-detection-ml/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+
+## Menjalankan REST API (FastAPI)
+
+Model XGBoost juga telah diintegrasikan ke dalam REST API menggunakan **FastAPI**.
+
+### 1. Instalasi Dependensi
+```bash
+pip install -r requirements.txt
